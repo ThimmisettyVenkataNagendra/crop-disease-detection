@@ -1,0 +1,9 @@
+streamlit~=1.54.0
+tensorflow~=2.21.0rc0
+numpy~=1.26.4
+pillow~=12.1.1
+twilio==9.10.1
+h5py==3.8.0
+labels~=20.1.0
+pylabels~=1.2.1
+python-dotenv
